@@ -2,13 +2,12 @@
 
 > Auth0 documentation
 
-- [Get Started (313 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications.
-- [Authenticate (219 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
-- [Manage Users (123 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
+- [Get Started (368 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
+- [Authenticate (268 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
+- [Manage Users (124 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [Brand (108 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
-- [Extend (245 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
-- [Secure (161 pages)](https://auth0.com/_llms/en/secure.txt): Protect Your Application, Call APIs On User's Behalf, Protect Your Tenant.
-- [Monitor (195 pages)](https://auth0.com/_llms/en/monitor.txt): Concepts, How To, Reference.
+- [Extend (246 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
+- [Secure (248 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
 - [AI Agents & MCP (98 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
 - [Dev Tools (858 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
 
@@ -42,6 +41,7 @@
 - [Auth0 Operational Policies](https://auth0.com/docs/troubleshoot/customer-support/operational-policies.md): Describes Auth0's established operational policies including billing, data export and transfer, load and penetration testing, rate limits, tenant restoration, and Dashboard authentication.
 - [Billing Policy](https://auth0.com/docs/troubleshoot/customer-support/operational-policies/billing-policy.md): Describes the billing policy which governs requests for billing mechanisms within the Auth0 Dashboard
 - [Auth0 Public Cloud Service Endpoints](https://auth0.com/docs/troubleshoot/customer-support/operational-policies/public-cloud-service-endpoints.md): Lists all the endpoints used by Auth0 public cloud service.
+- [Auth0 IP Addresses for Allow Lists](https://auth0.com/docs/secure/security-guidance/data-security/allowlist.md): Lists Auth0 IP addresses for use in allow lists for inbound traffic behind a firewall.
 - [Data Export and Transfer Policy](https://auth0.com/docs/troubleshoot/customer-support/operational-policies/data-export-and-transfer-policy.md): Describes Auth0 policies on exporting and transferring data.
 - [Change Freeze Policy](https://auth0.com/docs/troubleshoot/customer-support/operational-policies/change-freeze-policy.md): Learn about Auth0's change freeze policy, including currently scheduled periods and testing restrictions.
 - [Load Testing Policy](https://auth0.com/docs/troubleshoot/customer-support/operational-policies/load-testing-policy.md): Describes Auth0's Load Testing Policy.
@@ -141,13 +141,13 @@
 
 ## Indexes
 
-- [English / Get Started (313 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications.
-- [English / Authenticate (219 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
-- [English / Manage Users (123 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
+- [English / Get Started (368 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
+- [English / Authenticate (268 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
+- [English / Manage Users (124 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [English / Brand (108 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
-- [English / Extend (245 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
-- [English / Secure (161 pages)](https://auth0.com/_llms/en/secure.txt): Protect Your Application, Call APIs On User's Behalf, Protect Your Tenant.
-- [English / Monitor (195 pages)](https://auth0.com/_llms/en/monitor.txt): Concepts, How To, Reference.
+- [English / Extend (246 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
+- [English / Secure (248 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
+- [English / Secure / Logging & Monitoring (199 pages)](https://auth0.com/_llms/en/secure/logging-and-monitoring.txt): Concepts, How To, Reference, Use Cases.
 - [English / AI Agents & MCP (98 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
 - [English / Dev Tools (858 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
 - [English / Dev Tools / APIs (617 pages)](https://auth0.com/_llms/en/dev-tools/apis.txt):  , My Account API, My Organization API, Management API, Authentication API.
