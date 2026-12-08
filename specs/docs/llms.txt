@@ -2,14 +2,14 @@
 
 > Auth0 documentation
 
-- [Get Started (368 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
+- [Get Started (372 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
 - [Authenticate (268 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
 - [Manage Users (124 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [Brand (108 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
 - [Extend (246 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
 - [Secure (248 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
-- [AI Agents & MCP (98 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
-- [Dev Tools (858 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
+- [AI Agents & MCP (101 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
+- [Dev Tools (867 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
 
 ## Platform
 
@@ -141,23 +141,23 @@
 
 ## Indexes
 
-- [English / Get Started (368 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
+- [English / Get Started (372 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
 - [English / Authenticate (268 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
 - [English / Manage Users (124 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [English / Brand (108 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
 - [English / Extend (246 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
 - [English / Secure (248 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
 - [English / Secure / Logging & Monitoring (199 pages)](https://auth0.com/_llms/en/secure/logging-and-monitoring.txt): Concepts, How To, Reference, Use Cases.
-- [English / AI Agents & MCP (98 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
-- [English / Dev Tools (858 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
+- [English / AI Agents & MCP (101 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
+- [English / Dev Tools (867 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
 - [English / Dev Tools / APIs (617 pages)](https://auth0.com/_llms/en/dev-tools/apis.txt):  , My Account API, My Organization API, Management API, Authentication API.
 - [English / Dev Tools / APIs / Management API (496 pages)](https://auth0.com/_llms/en/dev-tools/apis/management-api.txt): Actions, Agents, Anomaly, Attack Protection, Branding, Client Grants, Client Profiles, Clients, Connection Profiles, Connections, Connections Directory Provisionings, Connections Scim Configurations, Custom Domains, Device Credentials, Email Templates, Emails, Event Streams, Events, Experimentation, Flows, Forms, Grants, Groups, Guardian, Hooks, Jobs, Keys, Log Streams, Logs, Network Acls, Organizations, Portals, Prompts, Rate Limit Policies, Refresh Tokens, Resource Servers, Risk Assessments, Roles, Rules, Rules Configs, Self Service Profiles, Sessions, Stats, Supplemental Signals, Tenants, Tickets, Token Exchange Profiles, User Attribute Profiles, User Blocks, Users, Users By Email, Verifiable Credentials, Workload Identity Issuers.
 - [English / Dev Tools / APIs / Management API / Organizations (49 pages)](https://auth0.com/_llms/en/dev-tools/apis/management-api/organizations.txt): Get organizations, Create an Organization, Get organization by name, Search organizations, Get organization, Delete organization, Modify an Organization, Get client grants associated to an organization, Associate a client grant with an organization, Remove a client grant from an organization, List organization client associations, Remove client associations from an organization, Associate clients with an organization, Get an organization client association, Update an organization client association, Get connections associated with an organization, Add a connection to an organization, Get a specific connection associated with an organization, Delete a connection from an organization, Update a connection for an organization, Retrieve all organization discovery domains, Create an organization discovery domain, Retrieve an organization discovery domain by domain name, Retrieve an organization discovery domain by ID, Delete an organization discovery domain, Update an organization discovery domain, Get connections enabled for an organization, Add connections to an organization, Get an enabled connection for an organization, Delete connections from an organization, Update the Connection of an Organization, Get invitations to an organization, Create invitations to an organization, Get a specific invitation to an Organization, Delete an invitation to an Organization, Get members who belong to an organization, Delete members from an organization, Add members to an organization, List organization member effective roles., List organization member role group sources., Get user roles assigned to an Organization member, Delete user roles from an Organization member, Assign user roles to an Organization member, List the members assigned to a role in the context of an organization, List the groups that are assigned to the organization., List the roles assigned to a group in the context of an organization., Remove roles assigned to a group in an organization context., Assign roles to a group in an organization context., List the groups assigned to a role in the context of an organization.
-- [English / Dev Tools / SDKs (204 pages)](https://auth0.com/_llms/en/dev-tools/sdks.txt): SDK Libraries, auth0-acul-js, auth0-acul-react, auth0-android, auth0-php.
+- [English / Dev Tools / SDKs (213 pages)](https://auth0.com/_llms/en/dev-tools/sdks.txt): SDK Libraries, auth0-java-mvc-common, auth0-acul-js, auth0-acul-react, auth0-android, auth0-php.
 - [English / Dev Tools / SDKs / auth0-acul-js (94 pages)](https://auth0.com/_llms/en/dev-tools/sdks/auth0-acul-js.txt): Classes, Interfaces.
 - [English / Dev Tools / SDKs / auth0-acul-react (100 pages)](https://auth0.com/_llms/en/dev-tools/sdks/auth0-acul-react.txt): Screens, Hooks, Interfaces.
-- [Canadian French (2400 pages)](https://auth0.com/_llms/fr-ca.txt): Pour commencer, Authentifier, Gérer les utilisateurs, Marque, Étendre, Sécuriser, Surveiller, Agents d’IA et MCP, Plateforme, Outils de développement.
-- [Canadian French / Pour commencer (312 pages)](https://auth0.com/_llms/fr-ca/pour-commencer.txt): Apprendre les bases, Guides de démarrage rapide, Outils d’IA, Configuration d’Auth0, Applications.
+- [Canadian French (2394 pages)](https://auth0.com/_llms/fr-ca.txt): Pour commencer, Authentifier, Gérer les utilisateurs, Marque, Étendre, Sécuriser, Surveiller, Agents d’IA et MCP, Plateforme, Outils de développement.
+- [Canadian French / Pour commencer (306 pages)](https://auth0.com/_llms/fr-ca/pour-commencer.txt): Apprendre les bases, Guides de démarrage rapide, Outils d’IA, Configuration d’Auth0, Applications.
 - [Canadian French / Authentifier (219 pages)](https://auth0.com/_llms/fr-ca/authentifier.txt): Ajouter une fonction de connexion, Provisionner les utilisateurs.
 - [Canadian French / Gérer les utilisateurs (123 pages)](https://auth0.com/_llms/fr-ca/gerer-les-utilisateurs.txt): Vue d’ensemble, Profils utilisateurs, Organisations, RBAC, Sessions et témoins.
 - [Canadian French / Marque (108 pages)](https://auth0.com/_llms/fr-ca/marque.txt): Personnaliser les pages de connexion, Personnaliser les portails, Domaines personnalisés, Personnaliser les courriels, Personnaliser les messages téléphoniques, Optimiser les conversions, Internationalisation et localisation.
@@ -175,8 +175,8 @@
 - [Canadian French / Outils de développement / SDK (204 pages)](https://auth0.com/_llms/fr-ca/outils-de-developpement/sdk.txt): Bibliothèques SDK, auth0-acul-js, auth0-acul-react, auth0-android, auth0-php.
 - [Canadian French / Outils de développement / SDK / auth0-acul-js (94 pages)](https://auth0.com/_llms/fr-ca/outils-de-developpement/sdk/auth0-acul-js.txt): Classes, Interfaces.
 - [Canadian French / Outils de développement / SDK / auth0-acul-react (100 pages)](https://auth0.com/_llms/fr-ca/outils-de-developpement/sdk/auth0-acul-react.txt): Écrans, Hooks, Interfaces.
-- [Japanese (2400 pages)](https://auth0.com/_llms/ja-jp.txt): はじめに, 認証, ユーザーを管理, ブランド, 拡張, セキュリティ, 監視, AIエージェントとMCP, プラットフォーム, 開発者ツール.
-- [Japanese / はじめに (312 pages)](https://auth0.com/_llms/ja-jp/tab.txt): 基本を学ぶ, クイックスタート, AIツール, Auth0の設定, アプリケーション.
+- [Japanese (2394 pages)](https://auth0.com/_llms/ja-jp.txt): はじめに, 認証, ユーザーを管理, ブランド, 拡張, セキュリティ, 監視, AIエージェントとMCP, プラットフォーム, 開発者ツール.
+- [Japanese / はじめに (306 pages)](https://auth0.com/_llms/ja-jp/tab.txt): 基本を学ぶ, クイックスタート, AIツール, Auth0の設定, アプリケーション.
 - [Japanese / 認証 (219 pages)](https://auth0.com/_llms/ja-jp/tab-e7325d8b.txt): ログインを追加する, ユーザーのプロビジョニング.
 - [Japanese / ユーザーを管理 (123 pages)](https://auth0.com/_llms/ja-jp/tab-b619e176.txt): 概要, ユーザープロファイル, Organizations, RBAC, セッションとクッキー.
 - [Japanese / ブランド (108 pages)](https://auth0.com/_llms/ja-jp/tab-4480a033.txt): ログインページのカスタマイズ, Portalをカスタマイズする, カスタムドメイン, メールのカスタマイズ, 電話メッセージのカスタマイズ, コンバージョンの最適化, 国際化とローカライズ.
