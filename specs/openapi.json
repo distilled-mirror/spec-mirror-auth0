@@ -80301,7 +80301,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionActivecampaignUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdActivecampaignEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionActivecampaignApiKey": {
         "type": "object",
@@ -80354,7 +80370,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionAirtableUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdAirtableEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionAirtableApiKey": {
         "type": "object",
@@ -80407,7 +80439,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionAuth0Uninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdAuth0Enum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionAuth0OauthApp": {
         "type": "object",
@@ -80460,7 +80508,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionBigqueryUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdBigqueryEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionBigqueryJwt": {
         "type": "object",
@@ -80513,7 +80577,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionClearbitUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdClearbitEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionClearbitApiKey": {
         "type": "object",
@@ -80566,7 +80646,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionDocusignUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdDocusignEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionDocusignOauthCode": {
         "type": "object",
@@ -80619,7 +80715,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionGoogleSheetsUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdGoogleSheetsEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionGoogleSheetsOauthCode": {
         "type": "object",
@@ -80681,7 +80793,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionHttpUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdHttpEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionHttpApiKey": {
         "type": "object",
@@ -80806,7 +80934,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionHubspotUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdHubspotEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionHubspotApiKey": {
         "type": "object",
@@ -80882,7 +81026,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionJwtUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdJwtEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionJwtJwt": {
         "type": "object",
@@ -80938,7 +81098,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionMailchimpUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdMailchimpEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionMailchimpApiKey": {
         "type": "object",
@@ -81014,7 +81190,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionMailjetUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdMailjetEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionMailjetApiKey": {
         "type": "object",
@@ -81070,7 +81262,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionPipedriveUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdPipedriveEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionPipedriveOauthCode": {
         "type": "object",
@@ -81203,7 +81411,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionZapier"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionResponseContent": {
         "type": "object",
@@ -81282,7 +81506,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionSalesforceUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdSalesforceEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionSalesforceOauthCode": {
         "type": "object",
@@ -81335,7 +81575,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionSendgridUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdSendgridEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionSendgridApiKey": {
         "type": "object",
@@ -81391,7 +81647,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionSlackUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdSlackEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionSlackOauthCode": {
         "type": "object",
@@ -81470,7 +81742,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionStripeUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdStripeEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionStripeKeyPair": {
         "type": "object",
@@ -81546,7 +81834,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionTelegramUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdTelegramEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionTelegramToken": {
         "type": "object",
@@ -81599,7 +81903,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionTwilioUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdTwilioEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionTwilioApiKey": {
         "type": "object",
@@ -81652,7 +81972,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionWhatsappUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdWhatsappEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionWhatsappToken": {
         "type": "object",
@@ -81705,7 +82041,23 @@
           {
             "$ref": "#/components/schemas/CreateFlowsVaultConnectionZapierUninitialized"
           }
-        ]
+        ],
+        "required": [
+          "name",
+          "app_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Flows Vault Connection name.",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "app_id": {
+            "$ref": "#/components/schemas/FlowsVaultConnectionAppIdZapierEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "CreateFlowsVaultConnectionZapierUninitialized": {
         "type": "object",
@@ -86601,7 +86953,8 @@
             "type": "string",
             "format": "ipv6"
           }
-        ]
+        ],
+        "minLength": 1
       },
       "EmailSparkPostRegionEnum": {
         "description": "Set to <code>eu</code> to use SparkPost service hosted in Western Europe. To use SparkPost hosted in North America, set it to <code>null</code>.",
@@ -124649,7 +125002,66 @@
           {
             "$ref": "#/components/schemas/FlowActionZapier"
           }
-        ]
+        ],
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type",
+          "action"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "forms-custom-identifier"
+          },
+          "alias": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "ACTIVECAMPAIGN",
+              "AIRTABLE",
+              "AUTH0",
+              "BIGQUERY",
+              "CLEARBIT",
+              "EMAIL",
+              "FLOW",
+              "GOOGLE_SHEETS",
+              "HTTP",
+              "HUBSPOT",
+              "JSON",
+              "JWT",
+              "MAILCHIMP",
+              "MAILJET",
+              "OTP",
+              "PIPEDRIVE",
+              "SALESFORCE",
+              "SENDGRID",
+              "SLACK",
+              "STRIPE",
+              "TELEGRAM",
+              "TWILIO",
+              "WHATSAPP",
+              "XML",
+              "ZAPIER"
+            ]
+          },
+          "action": {
+            "type": "string"
+          },
+          "allow_failure": {
+            "type": "boolean"
+          },
+          "mask_output": {
+            "type": "boolean"
+          },
+          "params": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
       },
       "FlowActionActivecampaign": {
         "type": "object",
@@ -124660,7 +125072,15 @@
           {
             "$ref": "#/components/schemas/FlowActionActivecampaignUpsertContact"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "LIST_CONTACTS",
+              "UPSERT_CONTACT"
+            ]
+          }
+        }
       },
       "FlowActionActivecampaignListContacts": {
         "type": "object",
@@ -124808,7 +125228,16 @@
           {
             "$ref": "#/components/schemas/FlowActionAirtableUpdateRecord"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "CREATE_RECORD",
+              "LIST_RECORDS",
+              "UPDATE_RECORD"
+            ]
+          }
+        }
       },
       "FlowActionAirtableCreateRecord": {
         "type": "object",
@@ -125049,7 +125478,20 @@
           {
             "$ref": "#/components/schemas/FlowActionAuth0MakeCall"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "CREATE_USER",
+              "GET_USER",
+              "UPDATE_USER",
+              "SEND_REQUEST",
+              "SEND_EMAIL",
+              "SEND_SMS",
+              "MAKE_CALL"
+            ]
+          }
+        }
       },
       "FlowActionAuth0CreateUser": {
         "type": "object",
@@ -125346,7 +125788,9 @@
             "type": "string",
             "format": "forms-expression"
           }
-        ]
+        ],
+        "minLength": 1,
+        "maxLength": 125
       },
       "FlowActionAuth0SendEmailParamsTo": {
         "type": "string",
@@ -125359,7 +125803,9 @@
             "type": "string",
             "format": "forms-expression"
           }
-        ]
+        ],
+        "minLength": 1,
+        "maxLength": 125
       },
       "FlowActionAuth0SendRequest": {
         "type": "object",
@@ -125629,7 +126075,14 @@
           {
             "$ref": "#/components/schemas/FlowActionBigqueryInsertRows"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "INSERT_ROWS"
+            ]
+          }
+        }
       },
       "FlowActionBigqueryInsertRows": {
         "type": "object",
@@ -125711,7 +126164,15 @@
           {
             "$ref": "#/components/schemas/FlowActionClearbitFindCompany"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "FIND_PERSON",
+              "FIND_COMPANY"
+            ]
+          }
+        }
       },
       "FlowActionClearbitFindCompany": {
         "type": "object",
@@ -125837,7 +126298,14 @@
           {
             "$ref": "#/components/schemas/FlowActionEmailVerifyEmail"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "VERIFY_EMAIL"
+            ]
+          }
+        }
       },
       "FlowActionEmailVerifyEmail": {
         "type": "object",
@@ -125949,7 +126417,20 @@
           {
             "$ref": "#/components/schemas/FlowActionFlowStoreVars"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "BOOLEAN_CONDITION",
+              "DELAY_FLOW",
+              "DO_NOTHING",
+              "ERROR_MESSAGE",
+              "MAP_VALUE",
+              "RETURN_JSON",
+              "STORE_VARS"
+            ]
+          }
+        }
       },
       "FlowActionFlowBooleanCondition": {
         "type": "object",
@@ -126417,7 +126898,14 @@
           {
             "$ref": "#/components/schemas/FlowActionGoogleSheetsAddRow"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "ADD_ROW"
+            ]
+          }
+        }
       },
       "FlowActionGoogleSheetsAddRow": {
         "type": "object",
@@ -126511,7 +126999,14 @@
           {
             "$ref": "#/components/schemas/FlowActionHttpSendRequest"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "SEND_REQUEST"
+            ]
+          }
+        }
       },
       "FlowActionHttpSendRequest": {
         "type": "object",
@@ -126666,7 +127161,16 @@
           {
             "$ref": "#/components/schemas/FlowActionHubspotUpsertContact"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "ENROLL_CONTACT",
+              "GET_CONTACT",
+              "UPSERT_CONTACT"
+            ]
+          }
+        }
       },
       "FlowActionHubspotEnrollContact": {
         "type": "object",
@@ -126891,7 +127395,16 @@
           {
             "$ref": "#/components/schemas/FlowActionJsonSerializeJson"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "CREATE_JSON",
+              "PARSE_JSON",
+              "SERIALIZE_JSON"
+            ]
+          }
+        }
       },
       "FlowActionJsonCreateJson": {
         "type": "object",
@@ -127084,7 +127597,16 @@
           {
             "$ref": "#/components/schemas/FlowActionJwtVerifyJwt"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "DECODE_JWT",
+              "SIGN_JWT",
+              "VERIFY_JWT"
+            ]
+          }
+        }
       },
       "FlowActionJwtDecodeJwt": {
         "type": "object",
@@ -127293,7 +127815,14 @@
           {
             "$ref": "#/components/schemas/FlowActionMailchimpUpsertMember"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "UPSERT_MEMBER"
+            ]
+          }
+        }
       },
       "FlowActionMailchimpUpsertMember": {
         "type": "object",
@@ -127388,7 +127917,14 @@
           {
             "$ref": "#/components/schemas/FlowActionMailjetSendEmail"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "SEND_EMAIL"
+            ]
+          }
+        }
       },
       "FlowActionMailjetSendEmail": {
         "type": "object",
@@ -127463,7 +127999,82 @@
               }
             }
           }
-        ]
+        ],
+        "additionalProperties": false,
+        "required": [
+          "connection_id",
+          "sender",
+          "recipient",
+          "type"
+        ],
+        "properties": {
+          "connection_id": {
+            "type": "string",
+            "maxLength": 30,
+            "format": "flows-vault-connections-id"
+          },
+          "sender": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "email"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "email": {
+                "type": "string"
+              }
+            }
+          },
+          "recipient": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "email"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "email": {
+                "type": "string"
+              }
+            }
+          },
+          "cc": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "email"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "email": {
+                "type": "string"
+              }
+            }
+          },
+          "subject": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "HTML",
+              "TEMPLATE"
+            ]
+          },
+          "content": {},
+          "template_id": {},
+          "variables": {},
+          "track_activity": {
+            "type": "boolean"
+          }
+        }
       },
       "FlowActionOtp": {
         "type": "object",
@@ -127474,7 +128085,15 @@
           {
             "$ref": "#/components/schemas/FlowActionOtpVerifyCode"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "GENERATE_CODE",
+              "VERIFY_CODE"
+            ]
+          }
+        }
       },
       "FlowActionOtpGenerateCode": {
         "type": "object",
@@ -127619,7 +128238,16 @@
           {
             "$ref": "#/components/schemas/FlowActionPipedriveAddPerson"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "ADD_DEAL",
+              "ADD_ORGANIZATION",
+              "ADD_PERSON"
+            ]
+          }
+        }
       },
       "FlowActionPipedriveAddDeal": {
         "type": "object",
@@ -127937,7 +128565,17 @@
           {
             "$ref": "#/components/schemas/FlowActionSalesforceUpdateLead"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "CREATE_LEAD",
+              "GET_LEAD",
+              "SEARCH_LEADS",
+              "UPDATE_LEAD"
+            ]
+          }
+        }
       },
       "FlowActionSalesforceCreateLead": {
         "type": "object",
@@ -128233,7 +128871,14 @@
           {
             "$ref": "#/components/schemas/FlowActionSendgridSendEmail"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "SEND_EMAIL"
+            ]
+          }
+        }
       },
       "FlowActionSendgridSendEmail": {
         "type": "object",
@@ -128321,7 +128966,14 @@
           {
             "$ref": "#/components/schemas/FlowActionSlackPostMessage"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "POST_MESSAGE"
+            ]
+          }
+        }
       },
       "FlowActionSlackPostMessage": {
         "type": "object",
@@ -128457,7 +129109,20 @@
           {
             "$ref": "#/components/schemas/FlowActionStripeUpdateCustomer"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "ADD_TAX_ID",
+              "CREATE_CUSTOMER",
+              "CREATE_PORTAL_SESSION",
+              "DELETE_TAX_ID",
+              "FIND_CUSTOMERS",
+              "GET_CUSTOMER",
+              "UPDATE_CUSTOMER"
+            ]
+          }
+        }
       },
       "FlowActionStripeAddTaxId": {
         "type": "object",
@@ -129006,7 +129671,14 @@
           {
             "$ref": "#/components/schemas/FlowActionTelegramSendMessage"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "SEND_MESSAGE"
+            ]
+          }
+        }
       },
       "FlowActionTelegramSendMessage": {
         "type": "object",
@@ -129080,7 +129752,15 @@
           {
             "$ref": "#/components/schemas/FlowActionTwilioSendSms"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "MAKE_CALL",
+              "SEND_SMS"
+            ]
+          }
+        }
       },
       "FlowActionTwilioMakeCall": {
         "type": "object",
@@ -129226,7 +129906,14 @@
           {
             "$ref": "#/components/schemas/FlowActionWhatsappSendMessage"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "SEND_MESSAGE"
+            ]
+          }
+        }
       },
       "FlowActionWhatsappSendMessage": {
         "type": "object",
@@ -129334,7 +130021,15 @@
           {
             "$ref": "#/components/schemas/FlowActionXmlSerializeXml"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "PARSE_XML",
+              "SERIALIZE_XML"
+            ]
+          }
+        }
       },
       "FlowActionXmlParseXml": {
         "type": "object",
@@ -129463,7 +130158,14 @@
           {
             "$ref": "#/components/schemas/FlowActionZapierTriggerWebhook"
           }
-        ]
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "TRIGGER_WEBHOOK"
+            ]
+          }
+        }
       },
       "FlowActionZapierTriggerWebhook": {
         "type": "object",
@@ -129988,6 +130690,35 @@
           "DOCUSIGN"
         ]
       },
+      "FlowsVaultConnectionAppIdEnum": {
+        "type": "string",
+        "description": "Flows Vault Connection app identifier.",
+        "minLength": 1,
+        "maxLength": 55,
+        "enum": [
+          "ACTIVECAMPAIGN",
+          "AIRTABLE",
+          "AUTH0",
+          "BIGQUERY",
+          "CLEARBIT",
+          "DOCUSIGN",
+          "GOOGLE_SHEETS",
+          "HTTP",
+          "HUBSPOT",
+          "JWT",
+          "MAILCHIMP",
+          "MAILJET",
+          "PIPEDRIVE",
+          "SALESFORCE",
+          "SENDGRID",
+          "SLACK",
+          "STRIPE",
+          "TELEGRAM",
+          "TWILIO",
+          "WHATSAPP",
+          "ZAPIER"
+        ]
+      },
       "FlowsVaultConnectionAppIdGoogleSheetsEnum": {
         "type": "string",
         "description": "Flows Vault Connection app identifier.",
@@ -130354,7 +131085,29 @@
           {
             "$ref": "#/components/schemas/FormBlockRichText"
           }
-        ]
+        ],
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "category",
+          "type"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "forms-custom-identifier"
+          },
+          "category": {
+            "$ref": "#/components/schemas/FormComponentCategoryBlockConst"
+          },
+          "type": {
+            "$ref": "#/components/schemas/FormBlockTypeEnum"
+          },
+          "config": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
       },
       "FormBlockDivider": {
         "type": "object",
@@ -130726,6 +131479,19 @@
           "DIVIDER"
         ]
       },
+      "FormBlockTypeEnum": {
+        "type": "string",
+        "enum": [
+          "DIVIDER",
+          "HTML",
+          "IMAGE",
+          "JUMP_BUTTON",
+          "RESEND_BUTTON",
+          "NEXT_BUTTON",
+          "PREVIOUS_BUTTON",
+          "RICH_TEXT"
+        ]
+      },
       "FormBlockTypeHtmlConst": {
         "type": "string",
         "enum": [
@@ -130780,12 +131546,42 @@
           {
             "$ref": "#/components/schemas/FormField"
           }
-        ]
+        ],
+        "required": [
+          "id",
+          "category",
+          "type"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "forms-custom-identifier"
+          },
+          "category": {
+            "$ref": "#/components/schemas/FormComponentCategoryEnum"
+          },
+          "type": {
+            "type": "string"
+          },
+          "config": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "unevaluatedProperties": true
       },
       "FormComponentCategoryBlockConst": {
         "type": "string",
         "enum": [
           "BLOCK"
+        ]
+      },
+      "FormComponentCategoryEnum": {
+        "type": "string",
+        "enum": [
+          "BLOCK",
+          "WIDGET",
+          "FIELD"
         ]
       },
       "FormComponentCategoryFieldConst": {
@@ -130921,7 +131717,44 @@
           {
             "$ref": "#/components/schemas/FormFieldUrl"
           }
-        ]
+        ],
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "category",
+          "type"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "forms-custom-identifier"
+          },
+          "category": {
+            "$ref": "#/components/schemas/FormComponentCategoryFieldConst"
+          },
+          "type": {
+            "$ref": "#/components/schemas/FormFieldTypeEnum"
+          },
+          "config": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hint": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "sensitive": {
+            "type": "boolean"
+          }
+        }
       },
       "FormFieldBoolean": {
         "type": "object",
@@ -131525,7 +132358,6 @@
       },
       "FormFieldFileConfigStorage": {
         "type": "object",
-        "additionalProperties": true,
         "required": [
           "type"
         ],
@@ -131533,7 +132365,8 @@
           "type": {
             "$ref": "#/components/schemas/FormFieldFileConfigStorageTypeEnum"
           }
-        }
+        },
+        "additionalProperties": true
       },
       "FormFieldFileConfigStorageTypeEnum": {
         "type": "string",
@@ -131818,7 +132651,16 @@
               }
             }
           }
-        ]
+        ],
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "$ref": "#/components/schemas/FormFieldPaymentConfigChargeTypeEnum"
+          }
+        },
+        "unevaluatedProperties": true
       },
       "FormFieldPaymentConfigChargeOneOff": {
         "type": "object",
@@ -131876,6 +132718,13 @@
             "type": "number",
             "minimum": 0.01
           }
+        ]
+      },
+      "FormFieldPaymentConfigChargeTypeEnum": {
+        "type": "string",
+        "enum": [
+          "ONE_OFF",
+          "SUBSCRIPTION"
         ]
       },
       "FormFieldPaymentConfigChargeTypeOneOffConst": {
@@ -132213,6 +133062,27 @@
           "EMAIL"
         ]
       },
+      "FormFieldTypeEnum": {
+        "type": "string",
+        "enum": [
+          "BOOLEAN",
+          "CARDS",
+          "CHOICE",
+          "CUSTOM",
+          "DATE",
+          "DROPDOWN",
+          "EMAIL",
+          "FILE",
+          "LEGAL",
+          "NUMBER",
+          "PASSWORD",
+          "PAYMENT",
+          "SOCIAL",
+          "TEL",
+          "TEXT",
+          "URL"
+        ]
+      },
       "FormFieldTypeFileConst": {
         "type": "string",
         "enum": [
@@ -132461,7 +133331,33 @@
           {
             "$ref": "#/components/schemas/FormStep"
           }
-        ]
+        ],
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "forms-custom-identifier"
+          },
+          "type": {
+            "$ref": "#/components/schemas/FormNodeTypeEnum"
+          },
+          "coordinates": {
+            "$ref": "#/components/schemas/FormNodeCoordinates"
+          },
+          "alias": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "config": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
       },
       "FormNodeCoordinates": {
         "type": "object",
@@ -132510,6 +133406,14 @@
           {
             "$ref": "#/components/schemas/FormEndingNodeId"
           }
+        ]
+      },
+      "FormNodeTypeEnum": {
+        "type": "string",
+        "enum": [
+          "FLOW",
+          "ROUTER",
+          "STEP"
         ]
       },
       "FormNodeTypeFlowConst": {
@@ -132760,7 +133664,44 @@
           {
             "$ref": "#/components/schemas/FormWidgetRecaptcha"
           }
-        ]
+        ],
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "category",
+          "type"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "forms-custom-identifier"
+          },
+          "category": {
+            "$ref": "#/components/schemas/FormComponentCategoryWidgetConst"
+          },
+          "type": {
+            "$ref": "#/components/schemas/FormWidgetTypeEnum"
+          },
+          "config": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hint": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "sensitive": {
+            "type": "boolean"
+          }
+        }
       },
       "FormWidgetAuth0VerifiableCredentials": {
         "type": "object",
@@ -132963,6 +133904,14 @@
         "type": "string",
         "enum": [
           "AUTH0_VERIFIABLE_CREDENTIALS"
+        ]
+      },
+      "FormWidgetTypeEnum": {
+        "type": "string",
+        "enum": [
+          "AUTH0_VERIFIABLE_CREDENTIALS",
+          "GMAPS_ADDRESS",
+          "RECAPTCHA"
         ]
       },
       "FormWidgetTypeGMapsAddressConst": {
@@ -144251,7 +145200,8 @@
               }
             }
           }
-        ]
+        ],
+        "minProperties": 1
       },
       "PatchRateLimitPolicyRequestContent": {
         "type": "object",
