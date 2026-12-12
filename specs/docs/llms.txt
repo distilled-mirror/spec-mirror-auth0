@@ -7,7 +7,7 @@
 - [Manage Users (125 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [Brand (108 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
 - [Extend (246 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
-- [Secure (248 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
+- [Secure (256 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
 - [AI Agents & MCP (101 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
 - [Dev Tools (893 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
 
@@ -146,8 +146,8 @@
 - [English / Manage Users (125 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [English / Brand (108 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
 - [English / Extend (246 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
-- [English / Secure (248 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
-- [English / Secure / Logging & Monitoring (199 pages)](https://auth0.com/_llms/en/secure/logging-and-monitoring.txt): Concepts, How To, Reference, Use Cases.
+- [English / Secure (256 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
+- [English / Secure / Logging & Monitoring (207 pages)](https://auth0.com/_llms/en/secure/logging-and-monitoring.txt): Concepts, How To, Reference, Use Cases.
 - [English / AI Agents & MCP (101 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
 - [English / Dev Tools (893 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
 - [English / Dev Tools / APIs (638 pages)](https://auth0.com/_llms/en/dev-tools/apis.txt):  , My Account API, My Organization API, Management API, Authentication API.

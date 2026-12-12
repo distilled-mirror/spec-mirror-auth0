@@ -84312,7 +84312,7 @@
               "integer",
               "null"
             ],
-            "description": "Lifetime of the token in seconds. Must be greater than 900"
+            "description": "Lifetime of the token in seconds. Must be greater than or equal to 900."
           }
         }
       },
@@ -148960,7 +148960,7 @@
             "x-release-lifecycle": "GA"
           },
           "token_lifetime": {
-            "description": "Lifetime of the tokens in seconds. Must be greater than 900. If not provided, the tokens don't expire.",
+            "description": "Lifetime of the tokens in seconds. Must be greater than or equal to 900. If not provided, the tokens don't expire.",
             "type": [
               "integer",
               "null"
