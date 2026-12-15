@@ -68233,7 +68233,7 @@
           },
           "cross_app_access_requesting_app": {
             "$ref": "#/components/schemas/CrossAppAccessRequestingApp",
-            "x-release-lifecycle": "EA"
+            "x-release-lifecycle": "GA"
           },
           "cross_app_access_resource_app": {
             "$ref": "#/components/schemas/CrossAppAccessResourceApp",
@@ -71569,16 +71569,13 @@
                 "$ref": "#/components/schemas/ConnectionSignOutEndpointSAML"
               },
               "token_endpoint_auth_method": {
-                "$ref": "#/components/schemas/ConnectionTokenEndpointAuthMethodEnum",
-                "x-release-lifecycle": "EA"
+                "$ref": "#/components/schemas/ConnectionTokenEndpointAuthMethodEnum"
               },
               "token_endpoint_auth_signing_alg": {
-                "$ref": "#/components/schemas/ConnectionTokenEndpointAuthSigningAlgEnum",
-                "x-release-lifecycle": "EA"
+                "$ref": "#/components/schemas/ConnectionTokenEndpointAuthSigningAlgEnum"
               },
               "token_endpoint_jwtca_aud_format": {
-                "$ref": "#/components/schemas/ConnectionTokenEndpointJwtcaAudFormatEnumOIDC",
-                "x-release-lifecycle": "EA"
+                "$ref": "#/components/schemas/ConnectionTokenEndpointJwtcaAudFormatEnumOIDC"
               },
               "user_id_attribute": {
                 "$ref": "#/components/schemas/ConnectionUserIdAttributeSAML"
@@ -77773,7 +77770,7 @@
           },
           "cross_app_access_requesting_app": {
             "$ref": "#/components/schemas/CrossAppAccessRequestingApp",
-            "x-release-lifecycle": "EA"
+            "x-release-lifecycle": "GA"
           },
           "cross_app_access_resource_app": {
             "$ref": "#/components/schemas/CreateCrossAppAccessResourceApp",
@@ -78663,8 +78660,7 @@
                 "const": "samlp"
               },
               "cross_app_access_requesting_app": {
-                "$ref": "#/components/schemas/CrossAppAccessRequestingApp",
-                "x-release-lifecycle": "EA"
+                "$ref": "#/components/schemas/CrossAppAccessRequestingApp"
               },
               "cross_app_access_resource_app": {
                 "$ref": "#/components/schemas/ConnectionCrossAppAccessResourceApp"
@@ -79134,7 +79130,7 @@
           },
           "cross_app_access_requesting_app": {
             "$ref": "#/components/schemas/CrossAppAccessRequestingApp",
-            "x-release-lifecycle": "EA"
+            "x-release-lifecycle": "GA"
           },
           "cross_app_access_resource_app": {
             "$ref": "#/components/schemas/CrossAppAccessResourceApp",
@@ -85336,11 +85332,11 @@
         "required": [
           "active"
         ],
-        "x-release-lifecycle": "EA",
+        "x-release-lifecycle": "GA",
         "properties": {
           "active": {
             "type": "boolean",
-            "description": "Set to `true` to enable the connection as a Requesting Application for Cross App Access. On `oidc` connections this requires `options.type` to be `back_channel`. Setting `false` is always accepted, so the role can be turned off even if the tenant or connection no longer supports it."
+            "description": "Set to `true` to enable the connection as a Requesting Application for Cross App Access. On `oidc` connections this requires `options.type` to be `back_channel`. On `samlp` connections with `options.oidc_metadata`, this requires `options.oidc_metadata.token_endpoint`. Setting `false` is always accepted, so the role can be turned off even if the tenant or connection no longer supports it."
           }
         }
       },
@@ -135308,7 +135304,7 @@
           },
           "cross_app_access_requesting_app": {
             "$ref": "#/components/schemas/CrossAppAccessRequestingApp",
-            "x-release-lifecycle": "EA"
+            "x-release-lifecycle": "GA"
           },
           "cross_app_access_resource_app": {
             "$ref": "#/components/schemas/CrossAppAccessResourceApp",
@@ -153980,7 +153976,7 @@
           },
           "cross_app_access_requesting_app": {
             "$ref": "#/components/schemas/CrossAppAccessRequestingApp",
-            "x-release-lifecycle": "EA"
+            "x-release-lifecycle": "GA"
           },
           "cross_app_access_resource_app": {
             "$ref": "#/components/schemas/UpdateCrossAppAccessResourceApp",
@@ -154647,8 +154643,7 @@
                 "$ref": "#/components/schemas/ConnectionOptionsSAML"
               },
               "cross_app_access_requesting_app": {
-                "$ref": "#/components/schemas/CrossAppAccessRequestingApp",
-                "x-release-lifecycle": "EA"
+                "$ref": "#/components/schemas/CrossAppAccessRequestingApp"
               },
               "cross_app_access_resource_app": {
                 "$ref": "#/components/schemas/ConnectionCrossAppAccessResourceApp"
@@ -155004,7 +154999,7 @@
           },
           "cross_app_access_requesting_app": {
             "$ref": "#/components/schemas/CrossAppAccessRequestingApp",
-            "x-release-lifecycle": "EA"
+            "x-release-lifecycle": "GA"
           },
           "cross_app_access_resource_app": {
             "$ref": "#/components/schemas/CrossAppAccessResourceApp",
