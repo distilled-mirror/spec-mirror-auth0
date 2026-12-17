@@ -35634,6 +35634,60 @@
           }
         ]
       },
+      "delete": {
+        "summary": "Delete an organization template",
+        "description": "Delete an Organization Template. The request is idempotent: it returns 204 whether or not the template exists. The default template cannot be deleted: set another template as the default first. A template assigned to at least one Organization cannot be deleted: unassign the Organizations first.\n",
+        "tags": [
+          "organization-templates"
+        ],
+        "operationId": "delete_organization-templates_by_id",
+        "x-release-lifecycle": "EA",
+        "x-operation-name": "delete",
+        "x-operation-group": "organizationTemplates",
+        "security": [
+          {
+            "bearerAuth": []
+          },
+          {
+            "oAuth2ClientCredentials": [
+              "delete:organization_templates"
+            ]
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "Organization Template identifier.",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "organization-template-id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Organization template successfully deleted."
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/DeleteOrganizationTemplateUnauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/DeleteOrganizationTemplateForbidden"
+          },
+          "409": {
+            "$ref": "#/components/responses/DeleteOrganizationTemplateConflict"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          }
+        },
+        "x-codeSamples": []
+      },
       "patch": {
         "summary": "Modify an organization template",
         "description": "Update the details of a specific Organization Template.\n",
@@ -59857,6 +59911,38 @@
       "DeleteOrganizationClientsUnauthorized": {
         "description": "Invalid token.",
         "x-description-1": "Invalid signature received for JSON Web Token validation.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/UnauthorizedSchema"
+            }
+          }
+        }
+      },
+      "DeleteOrganizationTemplateConflict": {
+        "description": "The organization template cannot be deleted because it is the tenant's default template or it is assigned to at least one organization.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ConflictSchema"
+            }
+          }
+        }
+      },
+      "DeleteOrganizationTemplateForbidden": {
+        "description": "Insufficient scope; expected any of: delete:organization_templates.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ForbiddenSchema"
+            }
+          }
+        }
+      },
+      "DeleteOrganizationTemplateUnauthorized": {
+        "description": "Invalid token.",
+        "x-description-1": "Invalid signature received for JSON Web Token validation.",
+        "x-description-2": "Client is not global.",
         "content": {
           "application/json": {
             "schema": {
@@ -142319,6 +142405,7 @@
           "agent_gateway.authentication.fail",
           "agent_gateway.operation.fail",
           "agent_gateway.operation.success",
+          "experiment.notification",
           "other"
         ]
       },
@@ -160844,6 +160931,7 @@
               "create:organization_templates": "Create Organization Templates",
               "read:organization_templates": "Read Organization Templates",
               "update:organization_templates": "Update Organization Templates",
+              "delete:organization_templates": "Delete Organization Templates",
               "create:portals": "Create Universal Portals",
               "read:portals": "Read Universal Portals",
               "update:portals": "Update Universal Portals",
