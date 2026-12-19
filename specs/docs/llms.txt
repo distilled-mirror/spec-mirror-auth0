@@ -3,7 +3,7 @@
 > Auth0 documentation
 
 - [Get Started (373 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
-- [Authenticate (271 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
+- [Authenticate (276 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
 - [Manage Users (125 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [Brand (104 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
 - [Extend (252 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
@@ -144,7 +144,7 @@
 ## Indexes
 
 - [English / Get Started (373 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
-- [English / Authenticate (271 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
+- [English / Authenticate (276 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
 - [English / Manage Users (125 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [English / Brand (104 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
 - [English / Extend (252 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.

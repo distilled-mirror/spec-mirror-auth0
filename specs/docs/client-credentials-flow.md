@@ -34,6 +34,10 @@ The easiest way to implement the Client Credentials Flow is to follow our [Backe
 
 Alternatively, you can use the Auth0 Authentication API to implement the Client Credentials Flow. For more information, read [Call Your API Using the Client Credentials Flow](https://auth0.com/docs/get-started/authentication-and-authorization-flow/client-credentials-flow/call-your-api-using-the-client-credentials-flow.md).
 
+## Authenticate without a stored secret
+
+If your application runs on a platform that issues identity tokens to its workloads, such as GitHub Actions or a cloud provider, it can use [Workload Federation](https://auth0.com/docs/authenticate/workload-federation) instead of a client secret or private key. The application sends its platform token as the client assertion in the Client Credentials request, and Auth0 checks it against rules you configure. Workload Federation is in Early Access.
+
 ## Learn more
 
 * [Auth0 Rules](https://auth0.com/docs/customize/rules.md)
@@ -41,3 +45,4 @@ Alternatively, you can use the Auth0 Authentication API to implement the Client 
 * [Tokens](https://auth0.com/docs/secure/tokens.md)
 * [Token Best Practices](https://auth0.com/docs/secure/tokens/token-best-practices.md)
 * [Which OAuth 2.0 Flow Should I Use?](https://auth0.com/docs/get-started/authentication-and-authorization-flow/which-oauth-2-0-flow-should-i-use.md)
+* [Workload Federation](https://auth0.com/docs/authenticate/workload-federation)
