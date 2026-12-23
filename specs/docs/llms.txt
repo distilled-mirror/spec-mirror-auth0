@@ -2,13 +2,13 @@
 
 > Auth0 documentation
 
-- [Get Started (373 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
+- [Get Started (377 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
 - [Authenticate (276 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
 - [Manage Users (125 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [Brand (104 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
 - [Extend (252 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
 - [Secure (257 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
-- [AI Agents & MCP (101 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
+- [AI Agents & MCP (103 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
 - [Dev Tools (905 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
 
 ## Platform
@@ -143,14 +143,14 @@
 
 ## Indexes
 
-- [English / Get Started (373 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
+- [English / Get Started (377 pages)](https://auth0.com/_llms/en/get-started.txt): Learn the Basics, Quickstarts, AI Tools, Auth0 Configuration, Applications, Tokens.
 - [English / Authenticate (276 pages)](https://auth0.com/_llms/en/authenticate.txt): Add Login, Provision Users.
 - [English / Manage Users (125 pages)](https://auth0.com/_llms/en/manage-users.txt): Overview, User Profiles, Organizations, RBAC, Sessions & Cookies.
 - [English / Brand (104 pages)](https://auth0.com/_llms/en/brand.txt): Customize Login Pages, Customize Portals, Custom Domains, Customize Emails, Customize Phone Messages, Optimize Conversions, Internationalization and Localization.
 - [English / Extend (252 pages)](https://auth0.com/_llms/en/extend.txt): Overview, Extensibility Runtime, Actions, Events, Extensions, Forms, Integrations, Rules, Hooks.
 - [English / Secure (257 pages)](https://auth0.com/_llms/en/secure.txt): Overview, Attack Protection, Logging & Monitoring, Tenant Access Control List, Token Vault, Highly Regulated Identity.
 - [English / Secure / Logging & Monitoring (208 pages)](https://auth0.com/_llms/en/secure/logging-and-monitoring.txt): Concepts, How To, Reference, Use Cases.
-- [English / AI Agents & MCP (101 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
+- [English / AI Agents & MCP (103 pages)](https://auth0.com/_llms/en/ai-agents-and-mcp.txt): Overview, Agent as Principal, AI Identity for B2B, Cross App Access (XAA), Personal Agent Protocol (Poppy), Auth for MCP, Auth for UCP.
 - [English / Dev Tools (905 pages)](https://auth0.com/_llms/en/dev-tools.txt): APIs, CLIs, SDKs, Universal Components.
 - [English / Dev Tools / APIs (649 pages)](https://auth0.com/_llms/en/dev-tools/apis.txt):  , My Account API, My Organization API, Management API, Authentication API, Teams API.
 - [English / Dev Tools / APIs / Management API (505 pages)](https://auth0.com/_llms/en/dev-tools/apis/management-api.txt): Actions, Agents, Anomaly, Attack Protection, Branding, Client Grants, Client Profiles, Clients, Connection Profiles, Connections, Connections Directory Provisionings, Connections Scim Configurations, Custom Domains, Device Credentials, Email Templates, Emails, Event Streams, Events, Experimentation, Flows, Forms, Grants, Groups, Guardian, Hooks, Jobs, Keys, Log Streams, Logs, Metric Streams, Network Acls, Organization Templates, Organizations, Portals, Prompts, Rate Limit Policies, Refresh Tokens, Resource Servers, Risk Assessments, Roles, Rules, Rules Configs, Self Service Profiles, Sessions, Stats, Supplemental Signals, Tenants, Tickets, Token Exchange Profiles, User Attribute Profiles, User Blocks, Users, Users By Email, Workload Identity Issuers.
