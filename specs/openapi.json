@@ -7934,7 +7934,7 @@
           }
         },
         "operationId": "get_client-grants_search",
-        "x-release-lifecycle": "EA",
+        "x-release-lifecycle": "GA",
         "x-operation-name": "search",
         "x-operation-request-parameters-name": "SearchClientGrantsRequestParameters",
         "x-operation-group": "clientGrants",
@@ -19456,10 +19456,9 @@
             "description": "Invalid request body.",
             "x-description-1": "Variation does not belong to the referenced feature flag.",
             "x-description-2": "Segment not found.",
-            "x-description-3": "allocations are required.",
-            "x-description-4": "Experiment draft limit exceeded. A tenant may hold at most 100 experiments in draft status; archive or activate an existing draft to create another.",
-            "x-description-5": "Ramp experiments require allocation_strategy: \"percentage\". Other strategies are incompatible with the levels schedule.",
-            "x-description-6": "Payload validation error: 'Additional properties not allowed: levels'."
+            "x-description-3": "Experiment draft limit exceeded. A tenant may hold at most 100 experiments in draft status; archive or activate an existing draft to create another.",
+            "x-description-4": "Ramp experiments require allocation_strategy: \"percentage\". Other strategies are incompatible with the levels schedule.",
+            "x-description-5": "Payload validation error: 'Additional properties not allowed: levels'."
           },
           "401": {
             "description": "Invalid token."
@@ -63225,8 +63224,10 @@
         "description": "Header text alignment",
         "enum": [
           "center",
+          "end",
           "left",
-          "right"
+          "right",
+          "start"
         ]
       },
       "BrandingThemeWidgetLogoPositionEnum": {
@@ -63234,9 +63235,11 @@
         "description": "Logo position",
         "enum": [
           "center",
+          "end",
           "left",
           "none",
-          "right"
+          "right",
+          "start"
         ]
       },
       "BrandingThemeWidgetSocialButtonsLayoutEnum": {
@@ -110176,6 +110179,9 @@
           },
           "transaction": {
             "$ref": "#/components/schemas/EventStreamCloudEventContextTransaction"
+          },
+          "origin": {
+            "$ref": "#/components/schemas/EventStreamCloudEventContextOrigin"
           }
         }
       },
@@ -110235,6 +110241,27 @@
             "description": "The auth strategy implemented by the connection."
           }
         }
+      },
+      "EventStreamCloudEventContextOrigin": {
+        "type": "object",
+        "description": "Origin describes the Auth0 or third-party service responsible for triggering\nthe entity change that produced this event.",
+        "additionalProperties": false,
+        "properties": {
+          "type": {
+            "$ref": "#/components/schemas/EventStreamCloudEventContextOriginTypeEnum"
+          }
+        }
+      },
+      "EventStreamCloudEventContextOriginTypeEnum": {
+        "type": "string",
+        "description": "The service that triggered the entity change.",
+        "enum": [
+          "my-organization-api",
+          "authentication-api",
+          "management-api",
+          "my-account-api",
+          "scim-api"
+        ]
       },
       "EventStreamCloudEventContextRequest": {
         "type": "object",
@@ -113835,6 +113862,7 @@
       },
       "EventStreamCloudEventOrgClientAddedObjectClient": {
         "type": "object",
+        "description": "A reference to a client containing only the client ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -113842,7 +113870,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "description": "The ID of the client."
+            "description": "The client identifier."
           }
         }
       },
@@ -113889,6 +113917,7 @@
       },
       "EventStreamCloudEventOrgClientAddedPreviousObjectClient": {
         "type": "object",
+        "description": "A reference to a client containing only the client ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -113896,7 +113925,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "description": "The ID of the client."
+            "description": "The client identifier."
           }
         }
       },
@@ -114048,6 +114077,7 @@
       },
       "EventStreamCloudEventOrgClientRemovedObjectClient": {
         "type": "object",
+        "description": "A reference to a client containing only the client ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -114055,7 +114085,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "description": "The ID of the client."
+            "description": "The client identifier."
           }
         }
       },
@@ -114098,6 +114128,7 @@
       },
       "EventStreamCloudEventOrgClientRemovedPreviousObjectClient": {
         "type": "object",
+        "description": "A reference to a client containing only the client ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -114105,7 +114136,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "description": "The ID of the client."
+            "description": "The client identifier."
           }
         }
       },
@@ -114261,6 +114292,7 @@
       },
       "EventStreamCloudEventOrgClientUpdatedObjectClient": {
         "type": "object",
+        "description": "A reference to a client containing only the client ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -114268,7 +114300,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "description": "The ID of the client."
+            "description": "The client identifier."
           }
         }
       },
@@ -114315,6 +114347,7 @@
       },
       "EventStreamCloudEventOrgClientUpdatedPreviousObjectClient": {
         "type": "object",
+        "description": "A reference to a client containing only the client ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -114322,7 +114355,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "description": "The ID of the client."
+            "description": "The client identifier."
           }
         }
       },
@@ -114496,6 +114529,7 @@
       },
       "EventStreamCloudEventOrgConnectionAddedObjectConnection": {
         "type": "object",
+        "description": "A reference to a connection containing only the connection ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -114651,6 +114685,7 @@
       },
       "EventStreamCloudEventOrgConnectionAddedPreviousObjectConnection": {
         "type": "object",
+        "description": "A reference to a connection containing only the connection ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -114893,6 +114928,7 @@
       },
       "EventStreamCloudEventOrgConnectionRemovedObjectConnection": {
         "type": "object",
+        "description": "A reference to a connection containing only the connection ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -114944,6 +114980,7 @@
       },
       "EventStreamCloudEventOrgConnectionRemovedPreviousObjectConnection": {
         "type": "object",
+        "description": "A reference to a connection containing only the connection ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -115126,6 +115163,7 @@
       },
       "EventStreamCloudEventOrgConnectionUpdatedObjectConnection": {
         "type": "object",
+        "description": "A reference to a connection containing only the connection ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -115281,6 +115319,7 @@
       },
       "EventStreamCloudEventOrgConnectionUpdatedPreviousObjectConnection": {
         "type": "object",
+        "description": "A reference to a connection containing only the connection ID.",
         "additionalProperties": false,
         "required": [
           "id"
@@ -117336,8 +117375,56 @@
           "name": {
             "type": "string",
             "description": "The name of the role."
+          },
+          "type": {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedObjectRoleType"
+          },
+          "owner_id": {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedObjectRoleOwnerId"
           }
         }
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedObjectRoleOwnerId": {
+        "description": "The owner of the role: the organization ID for organization roles, or `auth0` for\nAuth0-managed system roles. Not present for other tenant roles.",
+        "anyOf": [
+          {
+            "type": "string",
+            "description": "An auth0 organization identifier.",
+            "pattern": "org_[a-zA-Z0-9]{16}"
+          },
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedObjectRoleOwnerId1Enum"
+          }
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedObjectRoleOwnerId1Enum": {
+        "type": "string",
+        "enum": [
+          "auth0"
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedObjectRoleType": {
+        "description": "The scope of the role.",
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedObjectRoleType0Enum"
+          },
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedObjectRoleType1Enum"
+          }
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedObjectRoleType0Enum": {
+        "type": "string",
+        "enum": [
+          "tenant"
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedObjectRoleType1Enum": {
+        "type": "string",
+        "enum": [
+          "organization"
+        ]
       },
       "EventStreamCloudEventOrgMemberRoleAssignedObjectUser": {
         "type": "object",
@@ -117406,8 +117493,56 @@
           "name": {
             "type": "string",
             "description": "The name of the role."
+          },
+          "type": {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleType"
+          },
+          "owner_id": {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleOwnerId"
           }
         }
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleOwnerId": {
+        "description": "The owner of the role: the organization ID for organization roles, or `auth0` for\nAuth0-managed system roles. Not present for other tenant roles.",
+        "anyOf": [
+          {
+            "type": "string",
+            "description": "An auth0 organization identifier.",
+            "pattern": "org_[a-zA-Z0-9]{16}"
+          },
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleOwnerId1Enum"
+          }
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleOwnerId1Enum": {
+        "type": "string",
+        "enum": [
+          "auth0"
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleType": {
+        "description": "The scope of the role.",
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleType0Enum"
+          },
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleType1Enum"
+          }
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleType0Enum": {
+        "type": "string",
+        "enum": [
+          "tenant"
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectRoleType1Enum": {
+        "type": "string",
+        "enum": [
+          "organization"
+        ]
       },
       "EventStreamCloudEventOrgMemberRoleAssignedPreviousObjectUser": {
         "type": "object",
@@ -117585,8 +117720,56 @@
           "name": {
             "type": "string",
             "description": "The name of the role."
+          },
+          "type": {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedObjectRoleType"
+          },
+          "owner_id": {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedObjectRoleOwnerId"
           }
         }
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedObjectRoleOwnerId": {
+        "description": "The owner of the role: the organization ID for organization roles, or `auth0` for\nAuth0-managed system roles. Not present for other tenant roles.",
+        "anyOf": [
+          {
+            "type": "string",
+            "description": "An auth0 organization identifier.",
+            "pattern": "org_[a-zA-Z0-9]{16}"
+          },
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedObjectRoleOwnerId1Enum"
+          }
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedObjectRoleOwnerId1Enum": {
+        "type": "string",
+        "enum": [
+          "auth0"
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedObjectRoleType": {
+        "description": "The scope of the role.",
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedObjectRoleType0Enum"
+          },
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedObjectRoleType1Enum"
+          }
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedObjectRoleType0Enum": {
+        "type": "string",
+        "enum": [
+          "tenant"
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedObjectRoleType1Enum": {
+        "type": "string",
+        "enum": [
+          "organization"
+        ]
       },
       "EventStreamCloudEventOrgMemberRoleDeletedObjectUser": {
         "type": "object",
@@ -117655,8 +117838,56 @@
           "name": {
             "type": "string",
             "description": "The name of the role."
+          },
+          "type": {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleType"
+          },
+          "owner_id": {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleOwnerId"
           }
         }
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleOwnerId": {
+        "description": "The owner of the role: the organization ID for organization roles, or `auth0` for\nAuth0-managed system roles. Not present for other tenant roles.",
+        "anyOf": [
+          {
+            "type": "string",
+            "description": "An auth0 organization identifier.",
+            "pattern": "org_[a-zA-Z0-9]{16}"
+          },
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleOwnerId1Enum"
+          }
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleOwnerId1Enum": {
+        "type": "string",
+        "enum": [
+          "auth0"
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleType": {
+        "description": "The scope of the role.",
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleType0Enum"
+          },
+          {
+            "$ref": "#/components/schemas/EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleType1Enum"
+          }
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleType0Enum": {
+        "type": "string",
+        "enum": [
+          "tenant"
+        ]
+      },
+      "EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectRoleType1Enum": {
+        "type": "string",
+        "enum": [
+          "organization"
+        ]
       },
       "EventStreamCloudEventOrgMemberRoleDeletedPreviousObjectUser": {
         "type": "object",
@@ -146093,6 +146324,7 @@
           "mfa-voice",
           "mfa-phone",
           "mfa-webauthn",
+          "mfa-passkey",
           "mfa-sms",
           "mfa-email",
           "mfa-recovery-code",
@@ -148225,6 +148457,7 @@
           "reset-password-mfa-sms-challenge",
           "reset-password-mfa-voice-challenge",
           "reset-password-mfa-webauthn-platform-challenge",
+          "reset-password-mfa-passkey-challenge",
           "reset-password-mfa-webauthn-roaming-challenge",
           "custom-form",
           "consent",
@@ -148255,6 +148488,9 @@
           "mfa-webauthn-enrollment-success",
           "mfa-webauthn-error",
           "mfa-webauthn-not-available-error",
+          "mfa-passkey-challenge",
+          "mfa-passkey-error",
+          "mfa-passkey-not-available-error",
           "mfa-country-codes",
           "mfa-sms-enrollment",
           "mfa-sms-challenge",
